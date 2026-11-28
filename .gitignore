@@ -1,0 +1,40 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+venv/
+.venv/
+env/
+myenv/
+
+# Large datasets and metrics (CSV files)
+data/*.csv
+
+# ns-3 Simulation outputs & PCAPs (>450MB)
+simulation/results/pcap/
+simulation/results/flowmon/
+simulation/results/logs/
+simulation/results/config/
+simulation/results/*.json
+
+# Trained ML models (*.joblib)
+models/*.joblib
+
+# Generated reports, evaluation logs, and charts
+outputs/charts/*.png
+outputs/reports/*.csv
+outputs/reports/*.json
+outputs/reports/*.txt
+outputs/reports/*.log
+
+# Execution logs
+*.log
+pipeline.log
+
+# OS & Editor files
+.DS_Store
+.idea/
+.vscode/

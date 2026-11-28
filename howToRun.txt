@@ -1,0 +1,6 @@
+# تشغيل المحاكاة واستخراج النتائج باستخدام ns-3
+source ../venv/bin/activate
+BACKEND=ns3 NS3_DIR=~/Desktop/ns3_tcp/ns-3-dev ./run_pipeline.sh
+
+# تشغيل لوحة التحكم (Streamlit Dashboard)
+streamlit run dashboard/app.py

@@ -1,0 +1,19 @@
+{
+  "_comment": "Default experiment. CLI flags of run_simulation.py / env vars of run_pipeline.sh override these.",
+  "runs": 10,
+  "duration": 60,
+  "clients_per_class": 2,
+  "base_seed": 42,
+  "voip_packet_size": 160,
+  "voip_interval_ms": 20,
+  "start_jitter": 1.0,
+  "tcp_segment_size": 1448,
+  "video_top_mbps": 2.0,
+  "video_segment_s": 2.0,
+  "web_mean_think_s": 3.0,
+  "network_conditions": [
+    {"access_rate": "100Mbps", "access_delay": "2ms", "bottleneck_rate": "20Mbps", "bottleneck_delay": "10ms"},
+    {"access_rate": "50Mbps",  "access_delay": "5ms", "bottleneck_rate": "10Mbps", "bottleneck_delay": "20ms"},
+    {"access_rate": "100Mbps", "access_delay": "1ms", "bottleneck_rate": "30Mbps", "bottleneck_delay": "5ms"}
+  ]
+}
